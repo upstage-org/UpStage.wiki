@@ -1,5 +1,5 @@
 ### Info for planning the user interface of the new platform:
-This is an overview of the existing functionality of UpStage, as well as some of the new features that will need to be included in the interface.
+This is an overview of the existing functionality of UpStage, as well as some of the new features, that will need to be included in the interface.
 
 Issues: https://github.com/upstage-org/mobilise/issues
 ***
@@ -10,15 +10,12 @@ Issues: https://github.com/upstage-org/mobilise/issues
 * see player nicknames (exists in current UpStage - but requires a command; needs more intuitive method)
 * see audience nicknames (new)
 * change player/avatar nickname (exists in current UpStage - but requires a command, not intuitive) https://github.com/upstage-org/mobilise/issues/43
-* type in chat (exists in current UpStage)
+* text input field for chat window (exists in current UpStage)
 * adjust size of text in the chat window (exists in current UpStage but only if you know the command - not intuitive) https://github.com/upstage-org/mobilise/issues/51
-* enter clickable links into the text chat (exists in current UpStage but doesn't work properly) https://github.com/upstage-org/mobilise/issues/39
-* copy & paste text from the chat window (doesn't work in current UpStage)
 * private chat/communication channel for messaging with players, not seen by audience (new - currently in UpStage we have the whisper command, which allows us to enter text in the chat window that isn't seen by the audience; but this is not intuitive to do, & easy to make mistakes with) https://github.com/upstage-org/mobilise/issues/32
 * manage audience options, e.g. create and display a poll, enable a volunteer (new)
 * recording: an easy way to record a performance or rehearsal (new) https://github.com/upstage-org/mobilise/issues/53
 * edit text chat to remove inappropriate content or links (new) https://github.com/upstage-org/mobilise/issues/40
-* create static text messages to display on stage (new) https://github.com/upstage-org/mobilise/issues/38
 * tool palettes should never need to scroll (this is about the tools, not the media lists; currently in UpStage the tools themselves do not scroll, this was something that started to be done in Limelight and was immediately problematic) https://github.com/upstage-org/mobilise/issues/27
 
 **Avatars:**
@@ -80,12 +77,10 @@ https://github.com/upstage-org/mobilise/issues/58
 
 ***
 ### Audience actions - on stage:
-* choose a nickname, or be anonymous (new) https://github.com/upstage-org/mobilise/issues/44
+* option to choose a nickname, or be anonymous (new) https://github.com/upstage-org/mobilise/issues/44
 * change nickname (new) https://github.com/upstage-org/mobilise/issues/44
-* enter text in the chat (exists in current UpStage)
+* text input field for chat window (exists in current UpStage)
 * adjust size of text in the chat window (exists in current UpStage but only if you know the command - not possible for most audience members, not intuitive) https://github.com/upstage-org/mobilise/issues/52
-* enter clickable links into the text chat (exists in current UpStage but doesn't work properly) https://github.com/upstage-org/mobilise/issues/39
-* copy & paste text from the chat window (doesn't work in current UpStage)
 * applause (has been partially developed in current UpStage)
 * see counter of how many players and audience present on stage (exists in current UpStage)
 * see a list of nicknames, e.g. a dropdown menu as in the Tap (new)
@@ -98,7 +93,7 @@ https://github.com/upstage-org/mobilise/issues/58
 **General:**
 * access a list of stages (exists in current UpStage) https://github.com/upstage-org/mobilise/issues/26
 * see real-time numbers of connected players and audience across all stages & on specific stages (exists in current UpStage but is a bit buggy) https://github.com/upstage-org/mobilise/issues/14
-* other statistics? https://github.com/upstage-org/mobilise/issues/59
+* display other statistics? (new) https://github.com/upstage-org/mobilise/issues/59
 
 **Create/Edit stage:**
 * create a new stage (exists in current UpStage) https://github.com/upstage-org/mobilise/issues/18
@@ -134,6 +129,7 @@ https://github.com/upstage-org/mobilise/issues/58
 * select permissions - e.g. no-one else can use this media, use only with permission, anyone can use (new) https://github.com/upstage-org/mobilise/issues/7
 * add credit information - e.g. who made the media (new)
 *
+
 **Edit/View media:**
 * see an alphabetical list of all media - default setting to display media uploaded by current user (exists in current UpStage) https://github.com/upstage-org/mobilise/issues/11
 * filter list of media by user (uploader), stage, media type, medium (stream), and tags (exists in current UpStage)
@@ -151,6 +147,7 @@ https://github.com/upstage-org/mobilise/issues/58
 * edit credits - e.g. who created a media item or other information (new)
 * save changes to selected media item (exists in current UpStage)
 *
+
 **Edit profile:**
 * see your user details, including sign-up date, email and status (exists in current UpStage)
 * change password (exists in current UpStage)
