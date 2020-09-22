@@ -25,15 +25,39 @@ Issues: https://github.com/upstage-org/mobilise/issues
 **Backdrops:**
 * select a backdrop to appear on stage (exists in current UpStage)
 * animate selected backdrop (exists in current UpStage)
+* fade backdrop in and out (new)
 
 **Props:**
 * select a prop (exists in current UpStage - needs discussion about how this can work)
+* animate, fade, & otherwise manipulate prop (new)
 
 **Drawing:**
+* select a pen tool for drawing (exists in current UpStage)
+* adjust the colour of the pen tool (exists in current UpStage)
+* adjust the opacity of the pen tool (exists in current UpStage)
+* adjust the size (thickness) of the pen tool (exists in current UpStage)
+* draw a line directly on the stage (exists in current UpStage)
+* show or hide all of the drawing in one layer (exists in current UpStage)
+* fade in and out all of the drawing in one layer (exists in current UpStage)
+* clear/erase all of the drawing in one layer (exists in current UpStage)
+* clear/erase part of a drawing (new)
+* fade in and out part of a drawing (new)
+* show or hide part of a drawing (new)
+* move a drawing around on the stage (new)
+* create a drawing that is attached to an avatar (exists in current UpStage, but is not easy to do)
+* clear/erase a drawing that is attached to an avatar (exists in current UpStage, but is not easy to do)
 
 **Audio:**
+* select an audio track from the available list in the audio palette (exists in current UpStage)
+* play up to 3 audio tracks simultaneously (exists in current UpStage)
+* pause and stop a track that is playing (exists in current UpStage)
+* stop all tracks at the same time (exists in current UpStage)
+* adjust the volume of a specific track (exists in current UpStage)
+* start or stop a track at a specific time code (exists in current UpStage, but is fiddly & not easy to use)
+* cross-fade between two audio tracks (new)
 
 **Artist actions - in workshop:**
+
 
 **Audience actions - on stage:**
 * choose a nickname, or be anonymous (new)
