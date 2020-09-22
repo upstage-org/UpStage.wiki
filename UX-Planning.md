@@ -56,17 +56,52 @@ Issues: https://github.com/upstage-org/mobilise/issues
 * start or stop a track at a specific time code (exists in current UpStage, but is fiddly & not easy to use)
 * cross-fade between two audio tracks (new)
 
-**Artist actions - in workshop:**
-
-
-**Audience actions - on stage:**
+### Audience actions - on stage:
 * choose a nickname, or be anonymous (new)
 * change nickname (new)
 * enter text in the chat (exists in current UpStage)
 * applause (has been partially developed in current UpStage)
-* see counter of how many players and audience present on stage (& see list of nicknames, as in the Tap?) (currently see counter)
+* see counter of how many players and audience present on stage (exists in current UpStage)
+* see a list of nicknames, e.g. a dropdown menu as in the Tap (new)
 * "volunteer" - some way to appear on stage or be able to "speak" or in other way be a more active participant (new)
 * vote in a poll (new)
+
+### Artist actions - in workshop:
+
+**Create/Edit stage:**
+* create a new stage (exists in current UpStage)
+* edit an existing stage (exists in current UpStage)
+* edit the stage name (exists in current UpStage)
+* create and edit a splash message that displays while the stage is loading (exists in current UpStage)
+* assign media to a stage (exists in current UpStage)
+* remove media from a stage (exists in current UpStage)
+* assign players (users) to be able to access a stage as a player (exists in current UpStage)
+* assign players (users) to be able to edit a stage (exists in current UpStage)
+* clear a stage - removing all text chat, drawings and media that has been left "on stage"; note - this does not unassign media from a stage (exists in current UpStage)
+* show stage on the publicly visible stage list, or not (exists in current UpStage)
+* select background colours for stage and tool palettes (exists in current UpStage)
+* save stage and reload for any players and audience on the stage (exists in current UpStage)
+* save stage without reloading (exists in current UpStage)
+* lock stage, so that only the owner can edit it (exists in current UpStage)
+* print debug messages on stage (exists in current UpStage - useful for developers)
+* customise stage - eg which tool palettes are displayed (new)
+* customise the position of the chat window on the stage (new)
+* select tools or options to make available to audience (new)
+*
+**Upload media:**
+* select type of media to upload (avatar, prop, backdrop, audio) (exists in current UpStage)
+* give media a name and tags (exists in current UpStage)
+* browse to find file (exists in current UpStage)
+* if uploading an avatar, select and test voice (exists in current UpStage)
+* if uploading multi-frame image, select number of frames to upload (exists in current UpStage)
+* enable streaming (exists in current UpStage - but will streaming function in the same way in the new platform??)
+* test stream (exists in current UpStage - important to be able to do this in workshop, but may need different way in new platform)
+* if uploading audio, select "music" or "sound effect" ((exists in current UpStage - but is actually pretty redundant i think)
+* select stages to immediately assign media to at time of upload (exists in current UpStage)
+* select permissions - e.g. no-one else can use this media, use only with permission, anyone can use (new)
+* add credit information - e.g. who made the media (new)
+*
+
 
 ***
 
