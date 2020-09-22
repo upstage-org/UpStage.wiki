@@ -6,14 +6,19 @@ Issues: https://github.com/upstage-org/mobilise/issues
 ### Artist actions - on stage:
 
 **General:**
-* see player / audience counter (exists in current UpStage)
+* see player / audience counter (exists in current UpStage) https://github.com/upstage-org/mobilise/issues/30
 * see player nicknames (exists in current UpStage - but requires a command; needs more intuitive method)
 * see audience nicknames (new)
 * change player/avatar nickname (exists in current UpStage - but requires a command, not intuitive) https://github.com/upstage-org/mobilise/issues/43
 * type in chat (exists in current UpStage)
 * adjust size of text in the chat window (exists in current UpStage but only if you know the command - not intuitive) https://github.com/upstage-org/mobilise/issues/51
+* enter clickable links into the text chat (exists in current UpStage but doesn't work properly) https://github.com/upstage-org/mobilise/issues/39
+* copy & paste text from the chat window (doesn't work in current UpStage)
+* private chat/communication channel for messaging with players, not seen by audience (new - currently in UpStage we have the whisper command, which allows us to enter text in the chat window that isn't seen by the audience; but this is not intuitive to do, & easy to make mistakes with) https://github.com/upstage-org/mobilise/issues/32
 * manage audience options, e.g. create and display a poll, enable a volunteer (new)
 * recording: an easy way to record a performance or rehearsal (new) https://github.com/upstage-org/mobilise/issues/53
+* edit text chat to remove inappropriate content or links (new) https://github.com/upstage-org/mobilise/issues/40
+* create static text messages to display on stage (new) https://github.com/upstage-org/mobilise/issues/38
 
 **Avatars:**
 * select an avatar and place it on stage (exists in current UpStage)
@@ -57,7 +62,7 @@ https://github.com/upstage-org/mobilise/issues/58
 * clear/erase a drawing that is attached to an avatar (exists in current UpStage, but is not easy to do)
 
 **Audio:**
-* select an audio track from the available list in the audio palette (exists in current UpStage)
+* select an audio track from the available list in the audio palette (exists in current UpStage) https://github.com/upstage-org/mobilise/issues/30
 * play up to 3 audio tracks simultaneously (exists in current UpStage)
 * pause and stop a track that is playing (exists in current UpStage)
 * stop all tracks at the same time (exists in current UpStage)
@@ -71,6 +76,8 @@ https://github.com/upstage-org/mobilise/issues/58
 * change nickname (new) https://github.com/upstage-org/mobilise/issues/44
 * enter text in the chat (exists in current UpStage)
 * adjust size of text in the chat window (exists in current UpStage but only if you know the command - not possible for most audience members, not intuitive) https://github.com/upstage-org/mobilise/issues/52
+* enter clickable links into the text chat (exists in current UpStage but doesn't work properly) https://github.com/upstage-org/mobilise/issues/39
+* copy & paste text from the chat window (doesn't work in current UpStage)
 * applause (has been partially developed in current UpStage)
 * see counter of how many players and audience present on stage (exists in current UpStage)
 * see a list of nicknames, e.g. a dropdown menu as in the Tap (new)
@@ -103,7 +110,7 @@ https://github.com/upstage-org/mobilise/issues/58
 *
 **Upload media:**
 * select type of media to upload (avatar, prop, backdrop, audio) (exists in current UpStage)
-* give media a name and tags (exists in current UpStage)
+* give media a name and tags (exists in current UpStage) https://github.com/upstage-org/mobilise/issues/36
 * browse to find file (exists in current UpStage)
 * if uploading an avatar, select and test voice (exists in current UpStage) https://github.com/upstage-org/mobilise/issues/57
 * if uploading multi-frame image, select number of frames to upload (exists in current UpStage)
@@ -119,7 +126,7 @@ https://github.com/upstage-org/mobilise/issues/58
 * filter list of media by user (uploader), stage, media type, medium (stream), and tags (exists in current UpStage)
 * search list by tags (exists in current UpStage)
 * sort list by media name, uploader, stage, media type, tags, date uploaded (new)
-* click on item in list to get info/details - thumbnail image & type, file url, file size, date uploaded, uploader, voice, tags, stages assigned to, stream info  (exists in current UpStage)
+* click on item in list to get info/details - thumbnail image & type, file url, file size, date uploaded, uploader, voice, tags, stages assigned to, stream info  (exists in current UpStage) https://github.com/upstage-org/mobilise/issues/35
 * see full-size preview & animation of selected media item (exists in current UpStage)
 * edit name and voice of selected media item (exists in current UpStage)
 * replace media item with a new file (exists in current UpStage)
