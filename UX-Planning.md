@@ -101,8 +101,43 @@ Issues: https://github.com/upstage-org/mobilise/issues
 * select permissions - e.g. no-one else can use this media, use only with permission, anyone can use (new)
 * add credit information - e.g. who made the media (new)
 *
+**Edit/View media:**
+* see an alphabetical list of all media - default setting to display media uploaded by current user (exists in current UpStage)
+* filter list of media by user (uploader), stage, media type, medium (stream), and tags (exists in current UpStage)
+* search list by tags (exists in current UpStage)
+* sort list by media name, uploader, stage, media type, tags, date uploaded (new)
+* click on item in list to get info/details - thumbnail image & type, file url, file size, date uploaded, uploader, voice, tags, stages assigned to, stream info  (exists in current UpStage)
+* see full-size preview & animation of selected media item (exists in current UpStage)
+* edit name and voice of selected media item (exists in current UpStage)
+* replace media item with a new file (exists in current UpStage)
+* add tags to selected media item (exists in current UpStage)
+* download selected media item (exists in current UpStage)
+* delete selected media item (exists in current UpStage)
+* edit media permissions - e.g. whether other players can use this media item or not (new)
+* edit credits - e.g. who created a media item or other information (new)
+* save changes to selected media item (exists in current UpStage)
+*
+**Edit profile:**
+* see your user details, including sign-up date, email and status (exists in current UpStage)
+* change password (exists in current UpStage)
+* change email address (exists in current UpStage)
 
+**Edit profile - admin users only:** 
+* create new player (exists in current UpStage)
+* enter username, password and email address for new player (exists in current UpStage)
+* select status for new player - player, maker, unlimited maker, admin, creator (exists in current UpStage)
+* save new player (exists in current UpStage)
+* edit existing player (exists in current UpStage)
+* see an alphabetical list of all players (exists in current UpStage)
+* search list of all players (exists in current UpStage)
+* sort and filter player list by name, email, status, last login date, register date (new)
+* select a player from the list and see their details in side panel (exists in current UpStage)
+* edit player details - status, email, password (exists in current UpStage)
+* send a message to a player (new)
+* send a message to all players (new)
 
+**Edit page mode - admin users only:**
+* view and edit the content of the UpStage home page, workshop page, player page, stages page and sign up page (exists in current UpStage - note that this may change depending on how the new platform is designed; but there needs to be some way that admin users are able to update and customise information in the interface and introduction screens of an UpStage instance).
 ***
 
 3. What will be the different modes that will distinguish the mobile version from the web version? Is the mobile version only for spectators? 
