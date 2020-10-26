@@ -1,6 +1,6 @@
 # Tools
 * **Avatar:** An avatar is a graphic object that a player operates to move around the stage and speak, a sort of digital puppet (exists in current UpStage)
-* **Avatar Livestream or Webcam:** An avatar livestream is a live broadcast that connects with the performer’s webcam and it serves the same purpose as a regular avatar (exists in current UpStage with plugin)
+* **Avatar Livestream or Webcam:** An avatar livestream is a live broadcast that connects with the performer’s webcam and it serves the same purpose as a regular avatar (exists in current UpStage with plugin) (hvj - we usually referred to this as a "stream avatar" or "webcam avatar" - not a big difference, just the other way around)
 * **Backdrop or Virtual Background:** Backdrops are images or videos that fill the entire background area of the stage (exists in current UpStage)
 * **Props:** Props are elements that can be used by an avatar or on stage. They can be held by an avatar or be simply put as object in the scene. (exists in current UpStage – only linked to avatars)
 * **Draw:** Drawing layers allow you to directly draw on stage (exists in current UpStage)
