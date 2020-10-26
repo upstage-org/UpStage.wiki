@@ -29,6 +29,6 @@
 * **Online Stage:** A container that shows all the actions of the performer to the audience (New)
 * **Offline Stage:** A container where artists can prepare their elements before making them visible to the audience (New)
 * **Publish:** Making an element in the offline stage visible for the public on the online stage (New)
-*** Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with plugin) (**hvj** - actually not a plugin, you need to do it with other 3rd party software, screen recording)
+* ** Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with plugin) (**hvj** - actually not a plugin, you need to do it with other 3rd party software, screen recording)
 
 
