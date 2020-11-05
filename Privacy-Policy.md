@@ -1,18 +1,20 @@
 # Privacy Policy
 
+[Intro text - need to be clear what the policy is for - e.g. our hosted instance of UpStage, not anyone else's]
+
 ## Information Collection and Use
 
 We will never sell, share, transfer or rent your personal information for secondary purposes.
 
-We very consciously aim to minimise the amount of personal data we collect from our visitors. For example, we record IP addresses only in anonymised form, and do not use any third party trackers or analytics. We use a hosting provider we have researched and trust the Head Office for this company is in New York, in the United States (with data centres globally).
+We very consciously aim to minimise the amount of personal data we collect from our visitors. For example, we record IP addresses only in anonymised form, and do not use any third party trackers or analytics. We use a hosting provider we have researched and trust. The Head Office for this company is in New York, in the United States (with data centres globally).
 
 ## Authentication
-We use an authentication process that exchanges a token with either Apple, Facebook or Google (whichever you have selected). Other than this process unless you explicitly register we will not collect information about you.
+We use [offer the option of?] an authentication process that exchanges a token with either Apple, Facebook or Google (whichever you have selected). Other than this process, unless you explicitly register we will not collect information about you.
 
 
 ## Registering an Account
 
-When you register for an account, we collect and store the personal information that you give to us, which may include:
+When you register an account, we collect and store the personal information that you give to us, which may include:
 
 * contact information such as name, email address, mailing address, phone number;
 * unique identifiers such as user name, account number, and password (in hashed form)
@@ -23,7 +25,7 @@ We use this information to create an account for you, provide you with the servi
 
 ## Mailing Lists
 
-We offer free electronic newsletter to users. In order to do so, we gather the email addresses of users who voluntarily subscribe. Users may remove themselves from this mailing list by following the link provided in every newsletter that points users to the subscription management page.
+We offer free electronic newsletter to users [at the moment it's not really a newsletter, it's a sporadic announcements list ...]. In order to do so, we gather the email addresses of users who voluntarily subscribe. Users may remove themselves from this mailing list by following the link provided in every newsletter that points users to the subscription management page.
 
 ## Communication with You
 
@@ -31,9 +33,9 @@ When you choose to contact us, we may collect, store and use the personal inform
 
 ## Data Sharing
 
-We may collect anonymised statistics about use of this software for research and to report to funders. Without your explicit approval, we will not share any personal data with our projects.
+We may collect anonymised statistics about use of this software for research and to report to funders. Without your explicit approval, we will not share any personal data with our projects [with our funders? not sure what "projects" means here?].
 
-We will  maintain the privacy and security of your data.
+We will  maintain the privacy and security of your data. [should we say something about HOW we will do that?]
 
 ## Logging Policy
 
