@@ -1,15 +1,15 @@
 # Privacy Policy
 
-The following is the privacy policy pertaining to all instances of UpStage hosted by the original UpStage community, http://upstage.org.nz (if downloading and installing UpStage you should generate your own policy relevant to the instances you host). We aspire to ensure the protection of your private information and how we will undertake to do that is listed below
+The following is the privacy policy pertaining to all instances of UpStage at http://upstage.org.nz (if downloading and installing UpStage you should generate your own policy relevant to the instances you host). We aspire to ensure the protection of your private information and how we will undertake to do that is listed below.
 
 ## Information Collection and Use
 
 We will never sell, share, transfer or rent your personal information for secondary purposes.
 
-We very consciously aim to minimise the amount of personal data we collect from our visitors. For example, we record IP addresses only in anonymised form, and do not use any third party trackers or analytics. We use a hosting provider we have researched and trust. The Head Office for this company is in New York, in the United States (with data centres globally).
+We very consciously aim to minimise the amount of personal data we collect from our visitors. For example, we record IP addresses only in anonymised form, and do not use any third party trackers or analytics. We use a hosting provider we have researched and trust. The Head Office for this company is in New York, in the United States of America (with data centres globally).
 
 ## Authentication
-If you have not explicitly registered, (created a login and password) we use an authentication process that exchanges a token with either Apple, Facebook or Google (whichever you have selected). Other than this process, unless you explicitly register we will not collect information about you.
+If you have not explicitly registered (created a login and password on this UpStage instance), we offer an authentication process that exchanges a token with either Apple, Facebook or Google (whichever you have selected). Other than this process, unless you explicitly register we will not collect information about you.
 
 
 ## Registering an Account
@@ -19,17 +19,17 @@ When you register an account, we collect and store the personal information that
 * contact information such as name, email address, mailing address, phone number;
 * unique identifiers such as user name, account number, and password (in hashed form)
 * transactional data
-* other information required to provide the service
+* other information required to provide the service.
 
 We use this information to create an account for you, provide you with the service and to communicate with you about your account and the service.
 
 ## Mailing Lists
 
-We offer free electronic  lists to users. In order to do so, we gather the email addresses of users who voluntarily subscribe. Users may remove themselves from these lists by following the link provided in every email that points users to the subscription management page.
+We offer a free announcements email list. In order to do so, we gather the email addresses of users who voluntarily subscribe. Users may remove themselves from these lists by following the link provided in every email that points users to the subscription management page.
 
 ## Communication with You
 
-When you choose to contact us, we may collect, store and use the personal information that you provide, such as your name, email address, phone number and other information you choose to provide in the content of your message, so we can respond to your inquiry.
+When you choose to contact us, we may collect, store and use the personal information that you provide, such as your name, email address, phone number and other information you choose to provide in the content of your message, so that we can respond to your inquiry.
 
 ## Data Sharing
 
