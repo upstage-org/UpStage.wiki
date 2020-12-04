@@ -1,6 +1,6 @@
 # Privacy Policy
 
-The following is the privacy policy pertaining to all instances of UpStage at http://upstage.org.nz (if downloading and installing UpStage you should generate your own policy relevant to the instances you host). We aspire to ensure the protection of your private information and how we will undertake to do that is listed below.
+The following is the privacy policy pertaining to all instances of UpStage at [insert URL of server]. We aspire to ensure the protection of your private information and how we will undertake to do that is listed below.
 
 ## Information Collection and Use
 
