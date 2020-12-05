@@ -33,7 +33,7 @@
 * **Online Stage:** A container that shows all the actions of the performer to the audience (New) // (NOT APPLICABLE ANYMORE)
 * **Offline Stage:** A container where artists can prepare their elements before making them visible to the audience (New; discussion - this may also be the "publish/unpublish" state?) // (NOT APPLICABLE ANYMORE)
 * **Publish:** Making an element in the offline stage visible for the public on the online stage (New - same as online/offline stage?)
-* ** Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with plugin) (**hvj** - actually not a plugin, you need to do it with other 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)
+* ** Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)
 
 # Audience 
 * **Audience Chat Window:** Audience members can interact with the performance by typing into the text input field. Audience text is grey, silent and anonymous (exists in current UpStage)
