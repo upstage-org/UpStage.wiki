@@ -1,7 +1,12 @@
 # Upstage Spaces
-1.	Dashboard: The space where the workshops can be created and managed
-2.	Workshop: The backstage of the stage, it can be considered as the offline stage where artists can pre-prepare their scenes and the elements that are needed for their cyberformance
-3.	Stage: The space where the live Cyberformance happens 
+1.	Dashboard: The space where the stages can be created and managed
+* create and manage stages
+* manage player profile, admins can add and manage players
+* other top level administration e.g. access statistics	
+
+2.	Stage: The space where the live Cyberformance is created and happens
+* Live stage: rehearsals and presentation of cyberformance
+* Workshop: The backstage of the stage, it can be considered as the offline stage where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance
 
 # Tools
 * **Avatar:** An avatar is a graphic object that a player operates to move around the stage and speak, a sort of digital puppet (exists in current UpStage)
