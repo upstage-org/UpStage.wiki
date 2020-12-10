@@ -1,10 +1,10 @@
 # Upstage Spaces
-1.	Dashboard: The space where the stages can be created and managed
+1.	**Dashboard:** The space where the stages can be created and managed
 * create and manage stages
 * manage player profile, admins can add and manage players
 * other top level administration e.g. access statistics	
 
-2.	Stage: The space where the live Cyberformance is created and happens
+2.	**Stage:** The space where the live Cyberformance is created and happens
 * Live stage: rehearsals and presentation of cyberformance
 * Workshop: The backstage of the stage, it can be considered as the offline stage where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance
 
