@@ -1,12 +1,12 @@
 # Upstage Spaces
-1.	**Dashboard:** The space where the stages can be created and managed
+1.	**Dashboard:** The space where the stages can be created and managed (The administrative interface)
 * create and manage stages
 * manage player profile, admins can add and manage players
 * other top level administration e.g. access statistics	
 
 2.	**Stage:** The space where the live Cyberformance is created and happens
-* Live stage: rehearsals and presentation of cyberformance
-* Workshop: The backstage of the stage, it can be considered as the offline stage where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance
+* Live stage: rehearsals and presentation of cyberformance (Riad: The live stage can be public (Unlocked: Public performance) or private (Locked: Rehearsal) Maybe it's better to call it public and private instead of (un)/locked, what do you think?)
+* Workshop: The backstage of the stage, it can be considered as the offline stage where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance. It will serve as the media management of a performance. 
 
 # Tools
 * **Avatar:** a graphic object that a player operates to move around the stage and speak, a sort of digital puppet; able to speak aloud with text2speech, and text appears in chat and speech bubble.
@@ -17,6 +17,7 @@
 * **Draw:** tool to directly draw on stage 
 * **Shapes:** Shapes are elements that can be implemented in the stage. Such as circle, square, rectangle and triangle (New) (**hvj** - we discussed this at the last UX team meeting and didn't conclude if this would be useful; perhaps it's a "nice to have" rather than essential?)
 * **Audio:** Prerecorded mp3 (or any audio format?) files uploaded and assigned to the stage; tool palette to select, play, stop, mix together, adjust volume etc.
+* **Voice:** When you upload a new avatar, you can select a voice for it from the dropdown menu in the upload screen. To change the voice of an avatar that has been previously uploaded, go to edit screen for that avatar and select a new voice from the dropdown menu. In both situations, you can test the voices to decide which one you want. (exists in current UpStage)
 * **Zoom or camera:** Players can zoom into the stage, it can be used as a camera that moves around the stage (New) (**hvj** - interesting! could this be used for recording the performance? we had quite a bit of discussion about this & decided zoom is one possible feature & camera/recording is another feature https://github.com/upstage-org/mobilise/issues/53 - both need further research)
 * **Scene:** ability to save and edit an arrangement of media on the stage and then activate at certain point in a performance.
 
@@ -37,7 +38,7 @@
 * **Online Stage:** A container that shows all the actions of the performer to the audience (New) // (NOT APPLICABLE ANYMORE)
 * **Offline Stage:** A container where artists can prepare their elements before making them visible to the audience (New; discussion - this may also be the "publish/unpublish" state?) // (NOT APPLICABLE ANYMORE - or it can be called "Workshop" when the overlay is there?)
 * **Publish:** Making an element in the offline stage visible for the public on the online stage (New - same as online/offline stage?)
-* ** Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)
+* ** Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)// (Do we want to implement a paid subscription that gives access to a recording option?) 
 
 # Audience 
 * **Audience Chat Window:** Audience members can interact with the performance by typing into the text input field. Audience text is grey, silent and anonymous (exists in current UpStage)
