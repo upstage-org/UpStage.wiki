@@ -35,9 +35,11 @@
 * **Ease in/out:** Players can adjust parameters for avatar movement including speed, bounce, wobble etc; achieveable in CSS
 * **Stop:** When the avatar is in animation mode, the stop button stops the animation (exists in current UpStage)
 * **Player Chat Window:** Players can use text2speech synthesis, making avatars text into spoken aloud audio.  (exists in current UpStage; players can also type as audience when not holding an avatar)
+
 _* **Online Stage:** A container that shows all the actions of the performer to the audience (New) // (NOT APPLICABLE ANYMORE)_
 _* **Offline Stage:** A container where artists can prepare their elements before making them visible to the audience (New; discussion - this may also be the "publish/unpublish" state?) // (NOT APPLICABLE ANYMORE - or it can be called "Workshop" when the overlay is there?)_
-* **Publish:** Making an element in the offline stage visible for the public on the online stage (New - same as online/offline stage?)
+_* **Publish:** Making an element in the offline stage visible for the public on the online stage (New - same as online/offline stage?)_
+
 * ** Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)// (Do we want to implement a paid subscription that gives access to a recording option?) 
 
 # Audience 
