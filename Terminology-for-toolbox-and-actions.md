@@ -8,6 +8,18 @@
 * Live stage: rehearsals and presentation of cyberformance (Riad: The live stage can be public (Unlocked: Public performance) or private (Locked: Rehearsal) Maybe it's better to call it public and private instead of (un)/locked, what do you think?)
 * Workshop: The backstage of the stage, it can be considered as the offline stage where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance. It will serve as the media management of a performance. (would this be same as the private/locked stage?) 
 
+
+### NOTES
+***
+
+* _**Online Stage:** A container that shows all the actions of the performer to the audience (New) // (NOT APPLICABLE ANYMORE)_
+* _**Offline Stage:** A container where artists can prepare their elements before making them visible to the audience (New; discussion - this may also be the "publish/unpublish" state?) // (NOT APPLICABLE ANYMORE - or it can be called "Workshop" when the overlay is there?)_
+* _**Publish:** Making an element in the offline stage visible for the public on the online stage (New - same as online/offline stage?)_
+
+***
+
+
+
 # Tools
 * **Avatar:** a graphic object that a player operates to move around the stage and speak, a sort of digital puppet; able to speak aloud with text2speech, and text appears in chat and speech bubble.
 * **Stream:** an audio-visual feed that can be placed on the stage, moved around, manipulated (made larger / smaller, louder / quieter etc).
@@ -35,11 +47,6 @@
 * **Ease in/out:** Players can adjust parameters for avatar movement including speed, bounce, wobble etc; achieveable in CSS
 * **Stop:** When the avatar is in animation mode, the stop button stops the animation (exists in current UpStage)
 * **Player Chat Window:** Players can use text2speech synthesis, making avatars text into spoken aloud audio.  (exists in current UpStage; players can also type as audience when not holding an avatar)
-
-_* **Online Stage:** A container that shows all the actions of the performer to the audience (New) // (NOT APPLICABLE ANYMORE)_
-_* **Offline Stage:** A container where artists can prepare their elements before making them visible to the audience (New; discussion - this may also be the "publish/unpublish" state?) // (NOT APPLICABLE ANYMORE - or it can be called "Workshop" when the overlay is there?)_
-_* **Publish:** Making an element in the offline stage visible for the public on the online stage (New - same as online/offline stage?)_
-
 * **Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)// (Do we want to implement a paid subscription that gives access to a recording option?) 
 
 # Audience 
