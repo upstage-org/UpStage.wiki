@@ -1,12 +1,18 @@
 # Upstage Spaces
-1.	**Dashboard:** The space where the stages can be created and managed (The administrative interface)
-* create and manage stages
-* manage player profile, admins can add and manage players
-* other top level administration e.g. access statistics	
+1. **Foyer:** this is the public landing page for an UpStage instance (e.g. [upstage.live](https://upstage.live))
+* "What's On" - display of current and upcoming public performances: thumbnail image, title, brief description (maybe also participating players?) and live link at show time
+* Box Office - how to buy tickets
+* Player log-in ("stage door"): enter username and password to access the Dashboard
 
-2.	**Stage:** The space where the live Cyberformance is created and happens
-* Live stage: rehearsals and presentation of cyberformance (Riad: The live stage can be public (Unlocked: Public performance) or private (Locked: Rehearsal) Maybe it's better to call it public and private instead of (un)/locked, what do you think?)
-* Workshop: The backstage of the stage, it can be considered as the offline stage where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance. It will serve as the media management of a performance. (would this be same as the private/locked stage?) 
+2.	**Dashboard:** administrative interface:
+* create and manage stages (list of stage names; click on name to enter stage; alongside stage names, buttons to edit stage settings, access logs/recordings and clone or delete stage (hvj - need an interface for editing the stage settings; what should be possible here, & why should it be here & not part of the workshop overlay when you are in the stage itself?); display order: first "my stages" then others (alphabetical? chronological? sortable?)
+* manage player profile, admins can add and manage players 
+* statistics: access statistical reports relating to this UpStage instance
+* UpStage admin: customisable settings for this UpStage instance 
+
+3.	**Stage:** The space where the live Cyberformance is created and happens
+* Live stage: rehearsals and presentation of cyberformance (Riad: The live stage can be public (Unlocked: Public performance) or private (Locked: Rehearsal) 
+* Workshop overlay: where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance. It will serve as the media management of a performance. (would this be same as the private/locked stage? hvj: no, because it could be accessed during a public performance) 
 
 
 ### NOTES
