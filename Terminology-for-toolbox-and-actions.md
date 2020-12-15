@@ -57,6 +57,6 @@
 * **Audience Chat Window:** Audience members can interact with the performance by typing into the text input field. Audience text is grey, silent and anonymous (exists in current UpStage)
 * **Audience Engagement:** Audience members can choose from a set of emojis to express their enthusiasm and reaction while watching the performance. (clapping hands emoji, celebration emoji, hearts emoji, Smile emoji)  This option can be disabled in the workshop by the artists. (New) https://github.com/upstage-org/mobilise/issues/80
 
-# Maybe Terms (Can be implemented or removed later on) 
-* **Zoom or camera:** Players can zoom into the stage, it can be used as a camera that moves around the stage (New) (**hvj** - interesting! could this be used for recording the performance? we had quite a bit of discussion about this & decided zoom is one possible feature & camera/recording is another feature https://github.com/upstage-org/mobilise/issues/53 - both need further research)
-* **Shapes:** Shapes are elements that can be implemented in the stage. Such as circle, square, rectangle and triangle (New) (**hvj** - we discussed this at the last UX team meeting and didn't conclude if this would be useful; perhaps it's a "nice to have" rather than essential?)
+# Maybe/Nice to have Terms (Can be implemented or removed later on) 
+* **Zoom:** Players can zoom into the stage, it can be used as a camera that moves around the stage (New) (**hvj** - interesting! could this be used for recording the performance? we had quite a bit of discussion about this & decided zoom is one possible feature & camera/recording is another feature https://github.com/upstage-org/mobilise/issues/53 - both need further research)
+* **Shapes:** Shapes are elements that can be implemented in the stage. Such as circle, square, rectangle and triangle (New)
