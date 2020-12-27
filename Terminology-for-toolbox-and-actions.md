@@ -29,7 +29,6 @@
 * **Draw:** tool to directly draw on stage 
 * **Audio:** Prerecorded mp3 (or any audio format?) files uploaded and assigned to the stage; tool palette to select, play, stop, mix together, adjust volume etc.
 * **Voice:** When you upload a new avatar, you can select a voice for it from the dropdown menu in the upload screen. To change the voice of an avatar that has been previously uploaded, go to edit screen for that avatar and select a new voice from the dropdown menu. In both situations, you can test the voices to decide which one you want. (exists in current UpStage)
-* **Text chat window:** Text chat window is used to make avatars speak.The text appears after the avatar's name in the text chat window. It will be spoken aloud in the voice selected for that avatar 
 * **Preset:** ability to save and edit an arrangement of media on the stage and then activate at certain point in a performance.
 
 # Actions 
@@ -44,9 +43,9 @@
 * **Fade in/out:** Players can use a slider to fade an avatar, prop or backdrop in or out; achieveable in CSS
 * **Ease in/out:** Players can adjust parameters for avatar movement including speed, bounce, wobble etc; achieveable in CSS
 * **Stop:** When the avatar is in animation mode, the stop button stops the animation (exists in current UpStage)
-* **Player Chat Window:** Players can use text2speech synthesis, making avatars text into spoken aloud audio.  (exists in current UpStage; players can also type as audience when not holding an avatar)
+* **Player Chat Window:** Text chat window is used to make avatars speak.The text appears after the avatar's name in the text chat window. Players can use text2speech synthesis, making avatars text into spoken aloud audio in the voice selected for that avatar.  (exists in current UpStage; players can also type as audience when not holding an avatar)
 * **Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)// (Do we want to implement a paid subscription that gives access to a recording option?) 
-* _**Publish:** Making an element in the private stage visible on the public stage (New) _
+* **Publish:** Making an element in the private stage visible on the public stage (New) 
 
 # Audience 
 * **Audience Chat Window:** Audience members can interact with the performance by typing into the text input field. Audience text is grey, silent and anonymous (exists in current UpStage)
