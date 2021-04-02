@@ -21,15 +21,21 @@
 
 
 # Tools
-* **Avatar:** a graphic object that a player operates to move around the stage and speak, a sort of digital puppet; able to speak aloud with text2speech, and text appears in chat and speech bubble.
-* **Stream:** an audio-visual feed that can be placed on the stage, moved around, manipulated (made larger / smaller, louder / quieter etc).
+
 * **Backdrop** image that fills the entire background area of the stage.
+* **Avatar:** a graphic object that a player operates to move around the stage and speak, a sort of digital puppet; able to speak aloud with text2speech, and text appears in chat and speech bubble.
 * **Props:** Props are graphic elements that can be used by an avatar or on stage. They can be attached to an avatar (becoming a "costume prop") or be placed as object in the scene. (https://github.com/upstage-org/mobilise/issues/58)
-* **Wardrobe:** Costumes for avatars that will be linked to them (previously could be inputted in the props) (New) (do we need this term? / Elisa was using this term as costume, when a prop gets attached to an avatar it becomes a costume, maybe we need another word for it)
-* **Draw:** tool to directly draw on stage 
 * **Audio:** Prerecorded mp3 (or any audio format?) files uploaded and assigned to the stage; tool palette to select, play, stop, mix together, adjust volume etc.
+* **Stream:** an audio-visual feed that can be placed on the stage, moved around, manipulated (made larger / smaller, louder / quieter etc).
+* **Draw:** tool to directly draw on stage 
+* **Text:** Text Box that allows to write a text with choice of font, size and the options to make the text bold, italic or to underline it
+
+**Note:** There were some options that we had discussed in the tools action but they are no longer valid (e.g: costume prop, chat bubble that was in previous Upstage) Need to rework their definition in case we want to include them or not 
+
+**Should I remove this or put them as maybe/Nice to have? **
 * **Voice:** When you upload a new avatar, you can select a voice for it from the dropdown menu in the upload screen. To change the voice of an avatar that has been previously uploaded, go to edit screen for that avatar and select a new voice from the dropdown menu. In both situations, you can test the voices to decide which one you want. (exists in current UpStage)
 * **Preset:** ability to save and edit an arrangement of media on the stage and then activate at certain point in a performance.
+* **Wardrobe:** Costumes for avatars that will be linked to them (previously could be inputted in the props) (New) (do we need this term? / Elisa was using this term as costume, when a prop gets attached to an avatar it becomes a costume, maybe we need another word for it)
 
 # Actions 
 * **Opacity:** Players can play around with the opacity of the avatar, backdrop, props, drawing or shapes (New)
