@@ -12,7 +12,7 @@
 
 3.	**Stage:** The space where the live Cyberformance is created and happens
 * Live stage: rehearsals and presentation of cyberformance. The live stage can be public (viewed by an audience) or private (used for Rehearsal) 
-* Workshop overlay: where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance. It will serve as the media management of a performance.
+* Workshop overlay: where artists can upload media and pre-prepare scenes and the elements that are needed for their cyberformance. It will serve as the media management of a performance.(Riad: Are we still calling it as workshop? Is it now the scene section?) 
 
 
 
@@ -24,23 +24,16 @@
 
 * **Backdrop** image that fills the entire background area of the stage.
 * **Avatar:** a graphic object that a player operates to move around the stage and speak, a sort of digital puppet; able to speak aloud with text2speech, and text appears in chat and speech bubble.
-* **Props:** Props are graphic elements that can be used by an avatar or on stage. They can be attached to an avatar (becoming a "costume prop") or be placed as object in the scene. (https://github.com/upstage-org/mobilise/issues/58)
-* **Audio:** Prerecorded mp3 (or any audio format?) files uploaded and assigned to the stage; tool palette to select, play, stop, mix together, adjust volume etc.
+* **Props:** Props are graphic elements that can be used by an avatar or on stage. They are placed as object in the scene. 
+* **Audio:** Prerecorded audio (.wav,.mpeg,.mp4,.aac,.aacp,.ogg,.webm,.flac.) files uploaded and assigned to the stage; tool palette to select, play, stop, mix together, adjust volume etc.
 * **Stream:** an audio-visual feed that can be placed on the stage, moved around, manipulated (made larger / smaller, louder / quieter etc).
 * **Draw:** tool to directly draw on stage 
 * **Text:** Text Box that allows to write a text with choice of font, size and the options to make the text bold, italic or to underline it
 
-**Note:** There were some options that we had discussed in the tools action but they are no longer valid (e.g: costume prop, chat bubble that was in previous Upstage) Need to rework their definition in case we want to include them or not 
-
-**Should I remove this or put them as maybe/Nice to have? **
-* **Voice:** When you upload a new avatar, you can select a voice for it from the dropdown menu in the upload screen. To change the voice of an avatar that has been previously uploaded, go to edit screen for that avatar and select a new voice from the dropdown menu. In both situations, you can test the voices to decide which one you want. (exists in current UpStage)
-* **Preset:** ability to save and edit an arrangement of media on the stage and then activate at certain point in a performance.
-* **Wardrobe:** Costumes for avatars that will be linked to them (previously could be inputted in the props) (New) (do we need this term? / Elisa was using this term as costume, when a prop gets attached to an avatar it becomes a costume, maybe we need another word for it)
-
 # Actions 
-* **Opacity:** Players can play around with the opacity of the avatar, backdrop, props, drawing or shapes (New)
-* **Loop:** Players can repeat and loop a sound, stream or image (New) (**hvj** - it is currently possible to loop audio files)
-* **Transform:** In the transform setting, players can right click on avatar (or prop?) and are able to move, rotate, scale, flip, mirror and change the z-index and opacity of the avatar, backdrop, props, drawing or shapes (New) (**hvj** - rotating is currently possible, but not easy)
+* **Opacity:** Players can play around with the opacity of the avatar, props, stream, drawing or text (New)
+* **Loop:** Players can repeat and loop a sound, stream or image (New) (**hvj** - it is currently possible to loop audio files)(Not available yet)
+* **Transform:** In the transform setting, players can right click on avatar, props, drawing or text and are able to move, rotate, scale and change the z-index and opacity (New) 
 * **Reset:** Players can go back to the way the original element looked like in case they made any changes in the transform setting (New)
 * **Clear:** Players can remove all the element on stage (exists in current UpStage) (**hvj** - only removes avatars & props, not backdrops)
 * **Delete:** Players can individually delete the elements that they have on stage (exists in current UpStage – Under the name of drop) (**hvj** - "delete" could be confusing, as it implies the item is being completely deleted from the server)
@@ -60,3 +53,8 @@
 # Maybe/Nice to have Terms (Can be implemented or removed later on) 
 * **Zoom:** Players can zoom into the stage, it can be used as a camera that moves around the stage (New) (**hvj** - interesting! could this be used for recording the performance? we had quite a bit of discussion about this & decided zoom is one possible feature & camera/recording is another feature https://github.com/upstage-org/mobilise/issues/53 - both need further research)
 * **Shapes:** Shapes are elements that can be implemented in the stage. Such as circle, square, rectangle and triangle (New)
+* **Voice:** When you upload a new avatar, you can select a voice for it from the dropdown menu in the upload screen. To change the voice of an avatar that has been previously uploaded, go to edit screen for that avatar and select a new voice from the dropdown menu. In both situations, you can test the voices to decide which one you want. (existed in previous UpStage)
+* **Preset:** ability to save and edit an arrangement of media on the stage and then activate at certain point in a performance.
+* **Costume:** Costumes for avatars that will be linked to them (previously could be inputted in the props). They can be attached to an avatar
+* **Transform:** In the transform setting, players can right click on avatar, props, drawing or text and are able to flip and mirror 
+
