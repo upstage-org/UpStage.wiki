@@ -2,7 +2,7 @@
 1. **Foyer:** this is the public landing page for an UpStage instance (e.g. [upstage.live](https://upstage.live))
 * "What's On" - display of current and upcoming public performances: thumbnail image, title, brief description (maybe also participating players?) and live link at show time
 * Box Office - how to buy tickets
-* Player log-in ("stage door"): enter username and password to access Backstage [Helen: we have just had some discussion on Slack about changing "Dashboard" to "Backstage"]
+* Player log-in ("stage door"): enter username and password to access Backstage **[Helen: we have just had some discussion on Slack about changing "Dashboard" to "Backstage"]**
 
 2.	**Dashboard:** administrative interface:
 * create and manage stages (list of stage names; click on name to enter stage; alongside stage names, buttons to edit stage settings, access logs/recordings and clone or delete stage (hvj - need an interface for editing the stage settings; what should be possible here, & why should it be here & not part of the workshop overlay when you are in the stage itself?); display order: first "my stages" then others (alphabetical? chronological? sortable?)
