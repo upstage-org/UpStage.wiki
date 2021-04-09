@@ -29,6 +29,8 @@
 * **Stream:** an audio-visual feed that can be placed on the stage, moved around, manipulated (cropped into a circle/ made larger / smaller, louder / quieter etc).
 * **Draw:** tool to directly draw on stage 
 * **Text:** Text Box that allows to write a text with choice of font, size and the options to make the text bold, italic or to underline it
+* **Stage:** Everything that happens live on the stage and will be viewed in real time by the audience 
+* **Scene:** An offline stage where artists can prepare their assets before making them live. 
 
 # Actions 
 * **Opacity:** Players can play around with the opacity of the avatar, props, stream, drawing or text (New)
@@ -36,14 +38,17 @@
 * **Transform:** In the transform setting, players can right click on avatar, props, drawing or text and are able to move, rotate, scale and change the z-index and opacity (New) 
 * **Clear (Backdrop):** Players can remove the backdrop
 * **Clear (Drawing):** Players can clear our their entire drawing
-* **Delete:** Players can individually delete the elements that they have on stage by clicking delete on their keyboard (exists in current UpStage – Under the name of drop) (**hvj** - "delete" could be confusing, as it implies the item is being completely deleted from the server)
+* **Delete:** Players can individually delete the elements that they have on stage by clicking delete on their keyboard or by right clicking on element and choosing the delete icon (exists in current UpStage – Under the name of drop) (**hvj** - "delete" could be confusing, as it implies the item is being completely deleted from the server)
 * **Erase:** in the drawing tool, artists can erase parts of their drawing
-
-* **Animate:** Players will be able to animate their avatars and choose their movement and actions (exists in current UpStage; discussion about spritesheet animation - how could this work in the new platform?)
-* **Speed:** This button controls the avatar movement depending on an numeral equivalent of the movement (exists in current UpStage as Fast/Slow)
-* **Fade in/out:** Players can use a slider to fade an avatar, prop or backdrop in or out; achieveable in CSS
-* **Ease in/out:** Players can adjust parameters for avatar movement including speed, bounce, wobble etc; achieveable in CSS
-* **Stop:** When the avatar is in animation mode, the stop button stops the animation (exists in current UpStage)
+* **Release this avatar:** (Riad: I am not really sure how I can explain the release avatar option, any help?) 
+* **Bring to front:** Players can right click on their avatar or prop and choose which element appears on top of another
+* **Send to back:** Players can right click on their avatar or prop and choose which element appears at the back of another element 
+* **Change your nickname:** Each player can change the name of their avatar by right clicking on it and choosing the change your nickname option 
+* **Rotation**: When you right click on an avatar or prop, you can rotate it within a 45 degree radius 
+* **Slider**: When you right click on an avatar or prop, you can choose if the slider indicates the opacity, frame animation or speed of movement
+* **Frame Animation**: When places on the stage, animated avatars will appear as still images in the first frame of the animation, Once players right click on the avatar and choose the play option, the Frame animation starts 
+* **Move Speed:** This button controls the avatar movement. The default setting is for the avatar to jump to where you click (previously was under the command fast). When players go down with the slider, the avatar's movement becomes slower and it glides towards where the player clicked (previously was under the command slow) (exists in current UpStage as Fast/Slow)
+* **Stop:** When the avatar is in animation mode, players can click on the avatar and it will stop moving (exists in current UpStage)
 * **Player Chat Window:** Text chat window is used to make avatars speak.The text appears after the avatar's name in the text chat window. Players can use text2speech synthesis, making avatars text into spoken aloud audio in the voice selected for that avatar.  (exists in current UpStage; players can also type as audience when not holding an avatar) (Text aloud audio currently not available) 
 
 
@@ -61,4 +66,7 @@
 * **Publish:** Making an element in the private stage visible on the public stage (New) 
 * **Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)// (Do we want to implement a paid subscription that gives access to a recording option?) 
 * **Reset:** Players can go back to the way the original element looked like in case they made any changes in the transform setting (New)
+* **Fade in/out:** Players can use a slider to fade an avatar, prop or backdrop in or out; achieveable in CSS
+* **Ease in/out:** Players can adjust parameters for avatar movement including speed, bounce, wobble etc; achieveable in CSS
+
 
