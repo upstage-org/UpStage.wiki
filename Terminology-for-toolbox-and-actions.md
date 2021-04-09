@@ -43,8 +43,7 @@
 * **Ease in/out:** Players can adjust parameters for avatar movement including speed, bounce, wobble etc; achieveable in CSS
 * **Stop:** When the avatar is in animation mode, the stop button stops the animation (exists in current UpStage)
 * **Player Chat Window:** Text chat window is used to make avatars speak.The text appears after the avatar's name in the text chat window. Players can use text2speech synthesis, making avatars text into spoken aloud audio in the voice selected for that avatar.  (exists in current UpStage; players can also type as audience when not holding an avatar)
-* **Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)// (Do we want to implement a paid subscription that gives access to a recording option?) 
-* **Publish:** Making an element in the private stage visible on the public stage (New) 
+
 
 # Audience 
 * **Audience Chat Window:** Audience members can interact with the performance by typing into the text input field. Audience text is grey, silent and anonymous (exists in current UpStage)
@@ -56,5 +55,7 @@
 * **Voice:** When you upload a new avatar, you can select a voice for it from the dropdown menu in the upload screen. To change the voice of an avatar that has been previously uploaded, go to edit screen for that avatar and select a new voice from the dropdown menu. In both situations, you can test the voices to decide which one you want. (existed in previous UpStage)
 * **Preset:** ability to save and edit an arrangement of media on the stage and then activate at certain point in a performance.
 * **Costume:** Costumes for avatars that will be linked to them (previously could be inputted in the props). They can be attached to an avatar
-* **Transform:** In the transform setting, players can right click on avatar, props, drawing or text and are able to flip and mirror 
+* **Transform:** Additionally in the transform setting, players can right click on avatar, props, drawing or text and are able to flip and mirror 
+* **Publish:** Making an element in the private stage visible on the public stage (New) 
+* **Recording:** Artists and the Upstage Team can record the performance so they can keep in their archives. (exists in current UpStage with 3rd party software, screen recording; https://github.com/upstage-org/mobilise/issues/53)// (Do we want to implement a paid subscription that gives access to a recording option?) 
 
