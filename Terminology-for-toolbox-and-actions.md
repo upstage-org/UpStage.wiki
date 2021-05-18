@@ -38,7 +38,7 @@
 * **Transform:** In the transform setting, players can right click on avatar, props, drawing or text and are able to move, rotate, scale and change the z-index and opacity
 * **Clear (Backdrop):** Players can remove the backdrop
 * **Clear (Drawing):** Players can clear their entire drawing
-* **Delete:** Players can individually remove the media from the stage by selecting the object and clicking delete on their keyboard or by right clicking on an object and choosing the delete icon 
+* **Remove:** Players can individually remove the media from the stage by selecting the object and clicking delete on their keyboard or by right clicking on an object and choosing the delete icon (NOTE: we upload or delete media to and from the server; we assign or unassign media to and from a stage; and we place or remove media on the live stage)
 * **Erase:** in the drawing tool, artists can erase parts of their drawing
 * **Release this avatar:** (Riad: I am not really sure how I can explain the release avatar option, any help?) **[Helen: this probably needs to be explained in conjunction with "Hold avatar": When a player places an avatar on stage, they are by default "holding" that avatar and can operate it and speak as it. If they wish to leave the avatar on stage but no longer hold it, they can "Release this avatar" from the context menu."**
 * **Bring to front:** Players can right click on their avatar or prop and choose which element appears on top of another
